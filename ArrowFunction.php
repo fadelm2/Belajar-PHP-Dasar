@@ -20,3 +20,8 @@ $anonymousFunction = fn (): string =>
     "Hello {$firstName} {$lastName}" . PHP_EOL;
 
 echo $anonymousFunction();
+
+
+$sum = fn(int $a, int $b): int => $a + $b;
+
+echo $sum(10, 20);
